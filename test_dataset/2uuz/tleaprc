@@ -1,0 +1,6 @@
+source leaprc.protein.ff14SB
+mol = loadpdb "/test_dataset/test_dataset/2uuz/B_chain.pdb"
+check mol
+savePDB mol "/test_dataset/test_dataset/2uuz/B_chain.pdb_protonated.pdb"
+saveamberparm mol /test_dataset/test_dataset/2uuz/B_chain.pdb.prmtop /test_dataset/test_dataset/2uuz/B_chain.pdb.inpcrd
+quit
